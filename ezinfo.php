@@ -14,6 +14,8 @@ class bctoplevelnodeInfo
         return array(
             'Name' => "<a href='http://projects.ez.no/bctoplevelnode'>BC TopLevelNodes</a>",
             'Version' => "0.0.3",
+            'Official status' => "Deprecated",
+            'Replaced by' => "-",
             'Copyright' => "Copyright (C) 1999 - 2011 <a href='http://brookinsconsulting.com/'>Brookins Consulting</a>",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"
